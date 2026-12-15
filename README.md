@@ -26,6 +26,7 @@ A collection of LeetCode questions with solutions.
 | [0498-diagonal-traverse](https://github.com/Tushar-9009/Leetcode/tree/master/0498-diagonal-traverse) |
 | [0605-can-place-flowers](https://github.com/Tushar-9009/Leetcode/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Tushar-9009/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0643-maximum-average-subarray-i](https://github.com/Tushar-9009/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0661-image-smoother](https://github.com/Tushar-9009/Leetcode/tree/master/0661-image-smoother) |
 | [0704-binary-search](https://github.com/Tushar-9009/Leetcode/tree/master/0704-binary-search) |
 | [0766-toeplitz-matrix](https://github.com/Tushar-9009/Leetcode/tree/master/0766-toeplitz-matrix) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions with solutions.
 ## Sliding Window
 |  |
 | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Tushar-9009/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Tushar-9009/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Database
 |  |

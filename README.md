@@ -38,6 +38,7 @@ A collection of LeetCode questions with solutions.
 | [1051-height-checker](https://github.com/Tushar-9009/Leetcode/tree/master/1051-height-checker) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Tushar-9009/Leetcode/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1408-string-matching-in-an-array](https://github.com/Tushar-9009/Leetcode/tree/master/1408-string-matching-in-an-array) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Tushar-9009/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Tushar-9009/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1528-shuffle-string](https://github.com/Tushar-9009/Leetcode/tree/master/1528-shuffle-string) |
 | [1706-where-will-the-ball-fall](https://github.com/Tushar-9009/Leetcode/tree/master/1706-where-will-the-ball-fall) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions with solutions.
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Tushar-9009/Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Tushar-9009/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1732-find-the-highest-altitude](https://github.com/Tushar-9009/Leetcode/tree/master/1732-find-the-highest-altitude) |
 ## String Matching
 |  |
@@ -265,6 +267,7 @@ A collection of LeetCode questions with solutions.
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Tushar-9009/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Tushar-9009/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Tushar-9009/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Database
 |  |
